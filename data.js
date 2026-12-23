@@ -2,7 +2,7 @@
 // days[]: {date,dow,week,plan:[],q:{study,mistakes,bonus,virtue},cats:{study,bonus,virtue},score,note}
 // researchPlan: 日期 → {time, items:[{t,tag}], focus}  tag ∈ 精读/泛读/代码/输出/汇报/其他
 const DATA = {
-  meta: { name: "", version: 141, updated: "2026-12-22验收并创建计划", workbench: "工作台.html", dashboard: "dashboard.html" },
+  meta: { name: "", version: 142, updated: "2026-12-24补验收并创建计划", workbench: "工作台.html", dashboard: "dashboard.html" },
   handoff: {
     asOf: "2026-10-08",
     gaps: ["2026-09-20", "2026-09-21", "2026-09-22"],
@@ -15,7 +15,7 @@ const DATA = {
     semesterGoals: ["蓝桥杯报名(10月下旬)+每日刷题", "12月CET-6首考500+", "科研: 9.10首汇报(8页8-10分钟), 之后每周1深读+2扫描+双周简报, 证据卡10分制"],
   },
   report: { title: "CV方向初识 · 第一次组内汇报", date: "2026-09-10" },
-  streak: { current: 1, best: 10 },
+  streak: { current: 3, best: 10 },
   days: [
     { date: "2026-08-29", dow: "六", week: 202635, plan: ["整理两个社会实践项目的结项成果", "班委竞选PPT×2版（班长版+生活委员版）", "数媒大赛「官渡之战」继续推进", "数媒大赛：和黄想一起出点子", "大创分工：初步规划"], q: { study: "未做", mistakes: "—", bonus: "五项全部未做", virtue: "—" }, cats: { study: 0, bonus: 0, virtue: 0 }, score: 0, note: "用户主动申报全部未做，全天未执行，已顺延" },
     { date: "2026-08-30", dow: "日", week: 202635, plan: ["搭建conda/venv+PyTorch+Git smoke test", "速读ResNet动机与残差块", "输出M0环境卡", "基础45min: B站2.1数据操作+书2.1手敲", "〔顺延〕社会实践结项成果", "〔顺延〕班委竞选PPT×2", "〔顺延〕数媒大赛官渡之战推进", "〔顺延〕数媒大赛和黄想点子", "〔顺延〕大创分工规划", "置入课表", "研究选课(备好志愿顺序)", "新闻稿投稿"], q: { study: "课表已录/选课已研究", mistakes: "—", bonus: "环境搭建✓+torchvision smoke test✓；数媒大赛推进✓×2；ResNet速读✗、M0卡✗、d2l2.1✗", virtue: "未锻炼/无志愿；新闻稿投稿不计素质" },
@@ -120,7 +120,9 @@ const DATA = {
     { date: "2026-12-19", dow: "六", week: 202650, plan: ["计组学到第五章 PPT看1-3", "概率论作业"], done: [1,1], q: { study: "计组学到第五章、PPT看1-3✓；概率论作业✓", mistakes: "待记录", bonus: "—", virtue: "—" }, cats: { study: 1, bonus: 0, virtue: 0 }, score: 100, note: "用户确认两项全部完成，2/2，按完成比例计100分；达到打卡线，连续打卡记1天，历史最佳10天。作息记录：02:00睡，10:00起。" },
     { date: "2026-12-20", dow: "日", week: 202650, plan: ["计组学完6章节 PPT尽量看完", "准备软工导论验收"], done: [1,0], q: { study: "计组学完6章节、PPT尽量看完✓；准备软工导论验收未完成", mistakes: "待记录", bonus: "—", virtue: "—" }, cats: { study: 1, bonus: 0, virtue: 0 }, score: 50, note: "用户确认完成第1项，共1/2项，按完成比例计50分；未达到打卡线（需2项），连续打卡归零，历史最佳10天。作息记录：02:00睡，10:00起。" },
     { date: "2026-12-21", dow: "一", week: 202651, plan: ["完成软工导论验收", "复习计组 看完所有ppt"], done: [1,1], q: { study: "完成软工导论验收✓；复习计组、看完所有PPT✓", mistakes: "待记录", bonus: "—", virtue: "—" }, cats: { study: 1, bonus: 0, virtue: 0 }, score: 100, note: "用户确认两项全部完成，2/2，按完成比例计100分；达到打卡线，连续打卡记1天，历史最佳10天。" },
-    { date: "2026-12-22", dow: "二", week: 202651, plan: ["计组复习、做题", "体育理论期末考"], done: [0,0], q: { study: "待验收", mistakes: "待记录", bonus: "待验收", virtue: "待验收" }, cats: { study: 0, bonus: 0, virtue: 0 }, score: null, note: "用户创建今日两项计划，全部待验收。作息记录：02:00睡，09:00起。" },
+    { date: "2026-12-22", dow: "二", week: 202651, plan: ["计组复习、做题", "体育理论期末考"], done: [1,1], q: { study: "计组复习、做题✓；体育理论期末考✓", mistakes: "待记录", bonus: "—", virtue: "—" }, cats: { study: 1, bonus: 0, virtue: 0 }, score: 100, note: "用户确认两项全部完成，2/2，按完成比例计100分；达到打卡线，连续打卡记2天，历史最佳10天。作息记录：02:00睡，09:00起。" },
+    { date: "2026-12-23", dow: "三", week: 202651, plan: ["计组考试"], done: [1], q: { study: "计组考试✓", mistakes: "待记录", bonus: "—", virtue: "—" }, cats: { study: 1, bonus: 0, virtue: 0 }, score: 100, note: "用户创建计划并确认完成：计组考试，1/1，按完成比例计100分；达到打卡线，连续打卡记3天，历史最佳10天。" },
+    { date: "2026-12-24", dow: "四", week: 202651, plan: ["大物光学、振动学习复习，这一部分做题", "大物电磁学复习", "概率论两章+两章做题"], done: [0,0,0], q: { study: "待验收", mistakes: "待记录", bonus: "待验收", virtue: "待验收" }, cats: { study: 0, bonus: 0, virtue: 0 }, score: null, note: "用户创建今日三项计划，全部待验收。" },
   ],
   weeklyReviews: [
     { week: 202636, date: "2026-09-07", rate: 27, good: "社会实践结项提交、国创赛申报、志愿参加——三件大事全部落地；9.3当天DDL+PPT框架+平台UI+概率论作业也完成了", weak: "计划远超完成：没预估好社会实践和国创赛的耗时，科研冲刺Day1-7全部顺延，作业拖到周日夜还在赶；早起连续失败，熬夜太多（两大DDL是主因）", nextGoals: ["科研必须推进：冲刺Day1-12，汇报9.18，最晚线国庆前", "班长/志愿委员PPT + 一分钟演讲稿（还没做好）", "决定历史/软工实践要不要当组长", "优化Future is Now：修bug、随课表变化、周一少布置留机动", "大创赶紧分工安排任务", "整理每门专业课的自学资源清单（课少但要自己补的多）", "早起：本周6天里至少3天7:30起床", "教训：DDL堆积时第一件事=调整系统任务安排，每天聚焦重点"],

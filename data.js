@@ -2,7 +2,7 @@
 // days[]: {date,dow,week,plan:[],q:{study,mistakes,bonus,virtue},cats:{study,bonus,virtue},score,note}
 // researchPlan: 日期 → {time, items:[{t,tag}], focus}  tag ∈ 精读/泛读/代码/输出/汇报/其他
 const DATA = {
-  meta: { name: "", version: 149, updated: "2026-12-29验收并创建计划", workbench: "工作台.html", dashboard: "dashboard.html" },
+  meta: { name: "", version: 150, updated: "2026-12-30创建计划", workbench: "工作台.html", dashboard: "dashboard.html" },
   handoff: {
     asOf: "2026-10-08",
     gaps: ["2026-09-20", "2026-09-21", "2026-09-22"],
@@ -128,6 +128,7 @@ const DATA = {
     { date: "2026-12-27", dow: "日", week: 202651, plan: ["社会实践经验分享", "大物电磁学复习", "大物PPT做题", "（有时间）概率论以前章节复习、做题", "（有时间）共同体重点、作业选择题"], done: [1,1,1,0,0], q: { study: "社会实践经验分享✓；大物电磁学复习✓；大物PPT做题✓；有时间项：概率论以前章节复习做题、共同体重点及作业选择题未完成", mistakes: "待记录", bonus: "—", virtue: "—" }, cats: { study: 1, bonus: 0, virtue: 0 }, score: 60, note: "用户确认完成第1、2、3项，共3/5项，按完成比例计60分；未达到打卡线（需4项），连续打卡维持0天，历史最佳10天。" },
     { date: "2026-12-28", dow: "一", week: 202652, plan: ["物理考试", "物理平时章节点完成", "概率论作业", "概率论以前章节复习", "共同体重点看一遍"], done: [1,1,1,1,0], q: { study: "物理考试✓；物理平时章节点完成✓；概率论作业✓；概率论以前章节复习✓；共同体重点看一遍未完成", mistakes: "待记录", bonus: "—", virtue: "—" }, cats: { study: 1, bonus: 0, virtue: 0 }, score: 80, note: "用户确认完成第1、2、3、4项，共4/5项，按完成比例计80分；达到打卡线（4项），连续打卡记1天，历史最佳10天。" },
     { date: "2026-12-29", dow: "二", week: 202652, plan: ["复习共同体", "复习概率论"], done: [0,0], q: { study: "待验收", mistakes: "待记录", bonus: "待验收", virtue: "待验收" }, cats: { study: 0, bonus: 0, virtue: 0 }, score: null, note: "用户创建今日两项计划，全部待验收。" },
+    { date: "2026-12-30", dow: "三", week: 202652, plan: ["复习共同体重点，合上笔记写出 3 个要点并核对", "概率论旧章节选 3 道题独立做完并订正", "概率论新章节做 2 道题，写出每题所用公式的适用条件", "（可选）用 15 分钟重做共同体作业选择题，标出易混选项"], done: [0,0,0,0], q: { study: "待验收", mistakes: "待记录", bonus: "待验收", virtue: "待验收" }, cats: { study: 0, bonus: 0, virtue: 0 }, score: null, note: "前三项必做，第四项可选，四项均待验收。" },
   ],
   weeklyReviews: [
     { week: 202636, date: "2026-09-07", rate: 27, good: "社会实践结项提交、国创赛申报、志愿参加——三件大事全部落地；9.3当天DDL+PPT框架+平台UI+概率论作业也完成了", weak: "计划远超完成：没预估好社会实践和国创赛的耗时，科研冲刺Day1-7全部顺延，作业拖到周日夜还在赶；早起连续失败，熬夜太多（两大DDL是主因）", nextGoals: ["科研必须推进：冲刺Day1-12，汇报9.18，最晚线国庆前", "班长/志愿委员PPT + 一分钟演讲稿（还没做好）", "决定历史/软工实践要不要当组长", "优化Future is Now：修bug、随课表变化、周一少布置留机动", "大创赶紧分工安排任务", "整理每门专业课的自学资源清单（课少但要自己补的多）", "早起：本周6天里至少3天7:30起床", "教训：DDL堆积时第一件事=调整系统任务安排，每天聚焦重点"],
